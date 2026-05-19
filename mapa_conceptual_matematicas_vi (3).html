@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mapa Conceptual – Investigación de Operaciones</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap');
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Nunito', sans-serif;
+    background: #fafafa;
+    padding: 24px 12px 48px;
+  }
+  svg { display: block; margin: 0 auto; overflow: visible; }
+</style>
+</head>
+<body>
+
+<svg width="100%" viewBox="0 0 1060 1960" xmlns="http://www.w3.org/2000/svg">
+
+<!-- ══════════════════════════════════════════
+     DEFINICIÓN DE ESTILOS SVG
+══════════════════════════════════════════ -->
+<defs>
+  <filter id="sombra" x="-10%" y="-10%" width="120%" height="130%">
+    <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#00000018"/>
+  </filter>
+</defs>
+
+<!-- ══════════════════════════════════════════
+     LÍNEAS DE CONEXIÓN
+══════════════════════════════════════════ -->
+
+<!-- TÍTULO → IDEA -->
+<line stroke="#c4b8e8" stroke-width="2.5" fill="none" x1="530" y1="94"  x2="530" y2="138"/>
+
+<!-- IDEA → tronco -->
+<line stroke="#e8c94a" stroke-width="3" fill="none" x1="530" y1="196" x2="530" y2="256"/>
+
+<!-- TRONCO entre unidades -->
+<line stroke="#e8c94a" stroke-width="3" fill="none" x1="530" y1="302" x2="530" y2="392"/>
+<line stroke="#e8c94a" stroke-width="3" fill="none" x1="530" y1="438" x2="530" y2="548"/>
+<line stroke="#e8c94a" stroke-width="3" fill="none" x1="530" y1="594" x2="530" y2="704"/>
+<line stroke="#e8c94a" stroke-width="3" fill="none" x1="530" y1="750" x2="530" y2="860"/>
+<line stroke="#e8c94a" stroke-width="3" fill="none" x1="530" y1="906" x2="530" y2="1016"/>
+
+<!-- U1 ramas -->
+<line stroke="#aac4e8" stroke-width="2" fill="none" x1="420" y1="262" x2="200" y2="320"/>
+<line stroke="#aac4e8" stroke-width="2" fill="none" x1="200" y1="320" x2="200" y2="358"/>
+<line stroke="#aac4e8" stroke-width="2" fill="none" x1="200" y1="358" x2="200" y2="396"/>
+<line stroke="#aac4e8" stroke-width="2" fill="none" x1="640" y1="262" x2="860" y2="320"/>
+<line stroke="#aac4e8" stroke-width="2" fill="none" x1="860" y1="320" x2="860" y2="358"/>
+
+<!-- U2 ramas -->
+<line stroke="#90cfa8" stroke-width="2" fill="none" x1="420" y1="402" x2="150" y2="460"/>
+<line stroke="#90cfa8" stroke-width="2" fill="none" x1="150" y1="460" x2="150" y2="498"/>
+<line stroke="#90cfa8" stroke-width="2" fill="none" x1="150" y1="498" x2="150" y2="536"/>
+<line stroke="#90cfa8" stroke-width="2" fill="none" x1="530" y1="438" x2="530" y2="478"/>
+<line stroke="#90cfa8" stroke-width="2" fill="none" x1="530" y1="478" x2="530" y2="516"/>
+<line stroke="#90cfa8" stroke-width="2" fill="none" x1="640" y1="402" x2="910" y2="460"/>
+<line stroke="#90cfa8" stroke-width="2" fill="none" x1="910" y1="460" x2="910" y2="498"/>
+<line stroke="#90cfa8" stroke-width="2" fill="none" x1="910" y1="498" x2="910" y2="536"/>
+
+<!-- U3 ramas -->
+<line stroke="#d4c060" stroke-width="2" fill="none" x1="420" y1="558" x2="180" y2="616"/>
+<line stroke="#d4c060" stroke-width="2" fill="none" x1="180" y1="616" x2="180" y2="654"/>
+<line stroke="#d4c060" stroke-width="2" fill="none" x1="180" y1="654" x2="180" y2="692"/>
+<line stroke="#d4c060" stroke-width="2" fill="none" x1="640" y1="558" x2="880" y2="616"/>
+<line stroke="#d4c060" stroke-width="2" fill="none" x1="880" y1="616" x2="880" y2="654"/>
+<line stroke="#d4c060" stroke-width="2" fill="none" x1="880" y1="654" x2="880" y2="692"/>
+
+<!-- U4 ramas — Líneas de Espera enriquecida -->
+<line stroke="#c090d8" stroke-width="2" fill="none" x1="420" y1="714" x2="165" y2="772"/>
+<line stroke="#c090d8" stroke-width="2" fill="none" x1="165" y1="772" x2="165" y2="810"/>
+<line stroke="#c090d8" stroke-width="2" fill="none" x1="165" y1="810" x2="165" y2="848"/>
+<!-- extra sub rama izq -->
+<line stroke="#c090d8" stroke-width="1.5" fill="none" x1="165" y1="886" x2="165" y2="848"/>
+<line stroke="#c090d8" stroke-width="2" fill="none" x1="640" y1="714" x2="895" y2="772"/>
+<line stroke="#c090d8" stroke-width="2" fill="none" x1="895" y1="772" x2="895" y2="810"/>
+<line stroke="#c090d8" stroke-width="2" fill="none" x1="895" y1="810" x2="895" y2="848"/>
+
+<!-- U5 ramas — Inventarios -->
+<line stroke="#e09060" stroke-width="2" fill="none" x1="420" y1="870" x2="175" y2="928"/>
+<line stroke="#e09060" stroke-width="2" fill="none" x1="175" y1="928" x2="175" y2="966"/>
+<line stroke="#e09060" stroke-width="2" fill="none" x1="175" y1="966" x2="175" y2="1004"/>
+<line stroke="#e09060" stroke-width="2" fill="none" x1="640" y1="870" x2="885" y2="928"/>
+<line stroke="#e09060" stroke-width="2" fill="none" x1="885" y1="928" x2="885" y2="966"/>
+<line stroke="#e09060" stroke-width="2" fill="none" x1="885" y1="966" x2="885" y2="1004"/>
+
+<!-- U6 ramas — Teoría de Juegos enriquecida -->
+<line stroke="#60b8b8" stroke-width="2" fill="none" x1="420" y1="1026" x2="175" y2="1084"/>
+<line stroke="#60b8b8" stroke-width="2" fill="none" x1="175" y1="1084" x2="175" y2="1122"/>
+<line stroke="#60b8b8" stroke-width="2" fill="none" x1="175" y1="1122" x2="175" y2="1160"/>
+<line stroke="#60b8b8" stroke-width="2" fill="none" x1="175" y1="1160" x2="175" y2="1198"/>
+<line stroke="#60b8b8" stroke-width="2" fill="none" x1="640" y1="1026" x2="885" y2="1084"/>
+<line stroke="#60b8b8" stroke-width="2" fill="none" x1="885" y1="1084" x2="885" y2="1122"/>
+<line stroke="#60b8b8" stroke-width="2" fill="none" x1="885" y1="1122" x2="885" y2="1160"/>
+<line stroke="#60b8b8" stroke-width="2" fill="none" x1="885" y1="1160" x2="885" y2="1198"/>
+
+<!-- tronco → Interconexión -->
+<line stroke="#e8c94a" stroke-width="3" fill="none" x1="530" y1="1062" x2="530" y2="1290"/>
+
+<!-- Interconexión → transversal -->
+<line stroke="#c4b8e8" stroke-width="2" fill="none" x1="530" y1="1370" x2="530" y2="1430"/>
+
+
+<!-- ══════════════════════════════════════════
+     NODOS PRINCIPALES
+══════════════════════════════════════════ -->
+
+<!-- TÍTULO — elipse -->
+<ellipse cx="530" cy="64" rx="240" ry="40" fill="#b8e0f0" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="22" font-weight="900" fill="#0e3a5c" text-anchor="middle" x="530" y="58">Investigación</text>
+<text font-family="Nunito,sans-serif" font-size="22" font-weight="900" fill="#0e3a5c" text-anchor="middle" x="530" y="80">de Operaciones</text>
+
+<!-- enlace -->
+<text font-family="Nunito,sans-serif" font-size="10" font-weight="600" fill="#888" font-style="italic" text-anchor="middle" x="530" y="126">se basa en</text>
+
+<!-- IDEA CENTRAL -->
+<rect x="130" y="138" width="800" height="58" rx="14" fill="#a8ddb8" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="13" font-weight="800" fill="#0e3a1a" text-anchor="middle" x="530" y="161">Aplicación de modelos matemáticos para resolver problemas,</text>
+<text font-family="Nunito,sans-serif" font-size="13" font-weight="800" fill="#0e3a1a" text-anchor="middle" x="530" y="181">optimizar recursos y sustentar la toma de decisiones</text>
+
+<!-- enlace -->
+<text font-family="Nunito,sans-serif" font-size="10" font-weight="600" fill="#888" font-style="italic" text-anchor="middle" x="530" y="244">se desarrolla en</text>
+
+
+<!-- ══════════════════════════════════════════
+     U1 — INTRODUCCIÓN A LA I.O.
+══════════════════════════════════════════ -->
+<rect x="360" y="256" width="340" height="46" rx="13" fill="#5b8dd9" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="12" font-weight="800" fill="#fff" text-anchor="middle" x="530" y="275">Unidad 1</text>
+<text font-family="Nunito,sans-serif" font-size="12" font-weight="800" fill="#fff" text-anchor="middle" x="530" y="291">Introducción a la I.O.</text>
+
+<text font-family="Nunito,sans-serif" font-size="10" fill="#777" font-style="italic" text-anchor="middle" x="200" y="312">comprende</text>
+<text font-family="Nunito,sans-serif" font-size="10" fill="#777" font-style="italic" text-anchor="middle" x="860" y="312">aplica en</text>
+
+<!-- subs izq U1 -->
+<rect x="106" y="320" width="188" height="36" rx="9" fill="#ddeeff" stroke="#6699cc" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#1a3a5c" text-anchor="middle" x="200" y="336">Origen, naturaleza</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#1a3a5c" text-anchor="middle" x="200" y="350">y metodología I.O.</text>
+
+<rect x="106" y="358" width="188" height="36" rx="9" fill="#ddeeff" stroke="#6699cc" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#1a3a5c" text-anchor="middle" x="200" y="374">Concepto de</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#1a3a5c" text-anchor="middle" x="200" y="388">optimización</text>
+
+<rect x="106" y="396" width="188" height="36" rx="9" fill="#ddeeff" stroke="#6699cc" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#1a3a5c" text-anchor="middle" x="200" y="412">Modelos matemáticos</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#1a3a5c" text-anchor="middle" x="200" y="426">de I.O.</text>
+
+<!-- subs der U1 -->
+<rect x="766" y="320" width="188" height="36" rx="9" fill="#ddeeff" stroke="#6699cc" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#1a3a5c" text-anchor="middle" x="860" y="336">Empresas, finanzas,</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#1a3a5c" text-anchor="middle" x="860" y="350">gobierno y salud</text>
+
+<rect x="766" y="358" width="188" height="36" rx="9" fill="#ddeeff" stroke="#6699cc" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#1a3a5c" text-anchor="middle" x="860" y="374">Relación con la</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#1a3a5c" text-anchor="middle" x="860" y="388">administración</text>
+
+<text font-family="Nunito,sans-serif" font-size="10" fill="#777" font-style="italic" text-anchor="middle" x="530" y="382">conduce a</text>
+
+
+<!-- ══════════════════════════════════════════
+     U2 — PROGRAMACIÓN LINEAL
+══════════════════════════════════════════ -->
+<rect x="360" y="392" width="340" height="46" rx="13" fill="#4aab6e" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="12" font-weight="800" fill="#fff" text-anchor="middle" x="530" y="411">Unidad 2</text>
+<text font-family="Nunito,sans-serif" font-size="12" font-weight="800" fill="#fff" text-anchor="middle" x="530" y="427">Programación Lineal</text>
+
+<text font-family="Nunito,sans-serif" font-size="10" fill="#777" font-style="italic" text-anchor="middle" x="252" y="452">incluye</text>
+<text font-family="Nunito,sans-serif" font-size="10" fill="#777" font-style="italic" text-anchor="middle" x="530" y="462">métodos</text>
+<text font-family="Nunito,sans-serif" font-size="10" fill="#777" font-style="italic" text-anchor="middle" x="808" y="452">modela</text>
+
+<!-- subs izq U2 -->
+<rect x="56"  y="460" width="188" height="36" rx="9" fill="#eaf5ee" stroke="#5a9e72" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#1a4028" text-anchor="middle" x="150" y="476">Función objetivo:</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#1a4028" text-anchor="middle" x="150" y="490">max / min</text>
+
+<rect x="56"  y="498" width="188" height="36" rx="9" fill="#eaf5ee" stroke="#5a9e72" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#1a4028" text-anchor="middle" x="150" y="514">Variables decisión</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#1a4028" text-anchor="middle" x="150" y="528">y restricciones</text>
+
+<rect x="56"  y="536" width="188" height="36" rx="9" fill="#eaf5ee" stroke="#5a9e72" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#1a4028" text-anchor="middle" x="150" y="552">Recursos limitados</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#1a4028" text-anchor="middle" x="150" y="566">y holguras</text>
+
+<!-- subs centro U2 -->
+<rect x="436" y="478" width="188" height="36" rx="9" fill="#eaf5ee" stroke="#5a9e72" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#1a4028" text-anchor="middle" x="530" y="494">Método gráfico</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#1a4028" text-anchor="middle" x="530" y="508">(región factible)</text>
+
+<rect x="436" y="516" width="188" height="36" rx="9" fill="#eaf5ee" stroke="#5a9e72" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#1a4028" text-anchor="middle" x="530" y="532">Dual-simplex</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#1a4028" text-anchor="middle" x="530" y="546">(tabla iterativa)</text>
+
+<!-- subs der U2 -->
+<rect x="816" y="460" width="188" height="36" rx="9" fill="#eaf5ee" stroke="#5a9e72" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#1a4028" text-anchor="middle" x="910" y="476">Modelo de transporte</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#1a4028" text-anchor="middle" x="910" y="490">(costo mínimo)</text>
+
+<rect x="816" y="498" width="188" height="36" rx="9" fill="#eaf5ee" stroke="#5a9e72" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#1a4028" text-anchor="middle" x="910" y="514">Modelo de asignación</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#1a4028" text-anchor="middle" x="910" y="528">(método húngaro)</text>
+
+<rect x="816" y="536" width="188" height="36" rx="9" fill="#eaf5ee" stroke="#5a9e72" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#1a4028" text-anchor="middle" x="910" y="552">Uso de computadora</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#1a4028" text-anchor="middle" x="910" y="566">(Solver, Manager)</text>
+
+<text font-family="Nunito,sans-serif" font-size="10" fill="#777" font-style="italic" text-anchor="middle" x="530" y="538">incluye</text>
+
+
+<!-- ══════════════════════════════════════════
+     U3 — TEORÍA DE REDES
+══════════════════════════════════════════ -->
+<rect x="360" y="548" width="340" height="46" rx="13" fill="#d4a843" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="12" font-weight="800" fill="#fff" text-anchor="middle" x="530" y="567">Unidad 3</text>
+<text font-family="Nunito,sans-serif" font-size="12" font-weight="800" fill="#fff" text-anchor="middle" x="530" y="583">Teoría de Redes</text>
+
+<text font-family="Nunito,sans-serif" font-size="10" fill="#777" font-style="italic" text-anchor="middle" x="272" y="608">estudia</text>
+<text font-family="Nunito,sans-serif" font-size="10" fill="#777" font-style="italic" text-anchor="middle" x="788" y="608">administra con</text>
+
+<!-- subs izq U3 -->
+<rect x="86" y="616" width="188" height="36" rx="9" fill="#fef5d8" stroke="#c9a63a" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#4a3200" text-anchor="middle" x="180" y="632">Nodos, arcos,</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#4a3200" text-anchor="middle" x="180" y="646">grafos y rutas</text>
+
+<rect x="86" y="654" width="188" height="36" rx="9" fill="#fef5d8" stroke="#c9a63a" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#4a3200" text-anchor="middle" x="180" y="670">Árbol de peso mínimo</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#4a3200" text-anchor="middle" x="180" y="684">y ruta más corta</text>
+
+<rect x="86" y="692" width="188" height="36" rx="9" fill="#fef5d8" stroke="#c9a63a" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#4a3200" text-anchor="middle" x="180" y="708">Flujo máximo</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#4a3200" text-anchor="middle" x="180" y="722">en redes</text>
+
+<!-- subs der U3 -->
+<rect x="786" y="616" width="188" height="36" rx="9" fill="#fef5d8" stroke="#c9a63a" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#4a3200" text-anchor="middle" x="880" y="632">CPM — Ruta</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#4a3200" text-anchor="middle" x="880" y="646">Crítica</text>
+
+<rect x="786" y="654" width="188" height="36" rx="9" fill="#fef5d8" stroke="#c9a63a" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#4a3200" text-anchor="middle" x="880" y="670">PERT / tiempo</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#4a3200" text-anchor="middle" x="880" y="684">(probabilístico)</text>
+
+<rect x="786" y="692" width="188" height="36" rx="9" fill="#fef5d8" stroke="#c9a63a" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#4a3200" text-anchor="middle" x="880" y="708">PERT / costo</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#4a3200" text-anchor="middle" x="880" y="722">(control económico)</text>
+
+<text font-family="Nunito,sans-serif" font-size="10" fill="#777" font-style="italic" text-anchor="middle" x="530" y="694">permite</text>
+
+
+<!-- ══════════════════════════════════════════
+     U4 — LÍNEAS DE ESPERA  (Teoría de Colas)
+══════════════════════════════════════════ -->
+<rect x="350" y="704" width="360" height="46" rx="13" fill="#8a6bbf" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="12" font-weight="800" fill="#fff" text-anchor="middle" x="530" y="723">Unidad 5 · Líneas de Espera</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#e8e0ff" text-anchor="middle" x="530" y="740">(Teoría de Colas)</text>
+
+<text font-family="Nunito,sans-serif" font-size="10" fill="#777" font-style="italic" text-anchor="middle" x="257" y="762">define</text>
+<text font-family="Nunito,sans-serif" font-size="10" fill="#777" font-style="italic" text-anchor="middle" x="803" y="762">modela con</text>
+
+<!-- subs izq U4 — enriquecido con fuente, λ, μ -->
+<rect x="71" y="772" width="188" height="36" rx="9" fill="#ede8f8" stroke="#8a6bbf" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#2e1a5a" text-anchor="middle" x="165" y="787">Elementos: fuente,</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#2e1a5a" text-anchor="middle" x="165" y="801">cola y servidor</text>
+
+<rect x="71" y="810" width="188" height="36" rx="9" fill="#ede8f8" stroke="#8a6bbf" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#2e1a5a" text-anchor="middle" x="165" y="825">λ: tasa de llegada</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#2e1a5a" text-anchor="middle" x="165" y="839">μ: tasa de servicio</text>
+
+<rect x="71" y="848" width="188" height="36" rx="9" fill="#ede8f8" stroke="#8a6bbf" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#2e1a5a" text-anchor="middle" x="165" y="863">Disciplina de atención:</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#2e1a5a" text-anchor="middle" x="165" y="877">FIFO, prioridad</text>
+
+<!-- subs der U4 — configuraciones -->
+<rect x="801" y="772" width="188" height="36" rx="9" fill="#ede8f8" stroke="#8a6bbf" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#2e1a5a" text-anchor="middle" x="895" y="787">Monocanal M/M/1</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#2e1a5a" text-anchor="middle" x="895" y="801">(un servidor)</text>
+
+<rect x="801" y="810" width="188" height="36" rx="9" fill="#ede8f8" stroke="#8a6bbf" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#2e1a5a" text-anchor="middle" x="895" y="825">Multicanal: servidores</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#2e1a5a" text-anchor="middle" x="895" y="839">en paralelo y en serie</text>
+
+<rect x="801" y="848" width="188" height="36" rx="9" fill="#ede8f8" stroke="#8a6bbf" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#2e1a5a" text-anchor="middle" x="895" y="863">Métricas: L, Lq,</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#2e1a5a" text-anchor="middle" x="895" y="877">W, Wq, P₀</text>
+
+<text font-family="Nunito,sans-serif" font-size="10" fill="#777" font-style="italic" text-anchor="middle" x="530" y="856">analiza</text>
+
+
+<!-- ══════════════════════════════════════════
+     U5 — MODELO DE INVENTARIOS
+══════════════════════════════════════════ -->
+<rect x="360" y="860" width="340" height="46" rx="13" fill="#d46e4a" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="12" font-weight="800" fill="#fff" text-anchor="middle" x="530" y="879">Unidad 4</text>
+<text font-family="Nunito,sans-serif" font-size="12" font-weight="800" fill="#fff" text-anchor="middle" x="530" y="895">Modelo de Inventarios</text>
+
+<text font-family="Nunito,sans-serif" font-size="10" fill="#777" font-style="italic" text-anchor="middle" x="267" y="918">determina</text>
+<text font-family="Nunito,sans-serif" font-size="10" fill="#777" font-style="italic" text-anchor="middle" x="793" y="918">considera</text>
+
+<!-- subs izq U5 -->
+<rect x="81" y="928" width="188" height="36" rx="9" fill="#fde8d8" stroke="#d07048" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#4a1a00" text-anchor="middle" x="175" y="943">Lote económico clásico</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#4a1a00" text-anchor="middle" x="175" y="957">(CEP) — cantidad óptima</text>
+
+<rect x="81" y="966" width="188" height="36" rx="9" fill="#fde8d8" stroke="#d07048" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#4a1a00" text-anchor="middle" x="175" y="981">Tasa de producción</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#4a1a00" text-anchor="middle" x="175" y="995">finita</text>
+
+<rect x="81" y="1004" width="188" height="36" rx="9" fill="#fde8d8" stroke="#d07048" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#4a1a00" text-anchor="middle" x="175" y="1019">Descuentos</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#4a1a00" text-anchor="middle" x="175" y="1033">por cantidad</text>
+
+<!-- subs der U5 -->
+<rect x="791" y="928" width="188" height="36" rx="9" fill="#fde8d8" stroke="#d07048" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#4a1a00" text-anchor="middle" x="885" y="943">Inventarios</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#4a1a00" text-anchor="middle" x="885" y="957">con faltantes</text>
+
+<rect x="791" y="966" width="188" height="36" rx="9" fill="#fde8d8" stroke="#d07048" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#4a1a00" text-anchor="middle" x="885" y="981">Ventas perdidas</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#4a1a00" text-anchor="middle" x="885" y="995">por desabasto</text>
+
+<rect x="791" y="1004" width="188" height="36" rx="9" fill="#fde8d8" stroke="#d07048" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#4a1a00" text-anchor="middle" x="885" y="1019">Costos: ordenar,</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#4a1a00" text-anchor="middle" x="885" y="1033">mantener, faltante</text>
+
+<text font-family="Nunito,sans-serif" font-size="10" fill="#777" font-style="italic" text-anchor="middle" x="530" y="1006">estudia</text>
+
+
+<!-- ══════════════════════════════════════════
+     U6 — TEORÍA DE JUEGOS
+══════════════════════════════════════════ -->
+<rect x="350" y="1016" width="360" height="46" rx="13" fill="#4aabab" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="12" font-weight="800" fill="#fff" text-anchor="middle" x="530" y="1035">Unidad 6 · Teoría de Juegos</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#d0f5f5" text-anchor="middle" x="530" y="1052">(Decisiones en Conflicto)</text>
+
+<text font-family="Nunito,sans-serif" font-size="10" fill="#777" font-style="italic" text-anchor="middle" x="267" y="1074">analiza</text>
+<text font-family="Nunito,sans-serif" font-size="10" fill="#777" font-style="italic" text-anchor="middle" x="793" y="1074">resuelve con</text>
+
+<!-- subs izq U6 — enriquecido -->
+<rect x="81"  y="1084" width="188" height="36" rx="9" fill="#d8f5f5" stroke="#4aabab" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#0e3530" text-anchor="middle" x="175" y="1099">Estrategias puras</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#0e3530" text-anchor="middle" x="175" y="1113">(punto de silla = Minimax)</text>
+
+<rect x="81"  y="1122" width="188" height="36" rx="9" fill="#d8f5f5" stroke="#4aabab" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#0e3530" text-anchor="middle" x="175" y="1137">Estrategias mixtas</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#0e3530" text-anchor="middle" x="175" y="1151">(probabilidades xᵢ, yⱼ)</text>
+
+<rect x="81"  y="1160" width="188" height="36" rx="9" fill="#d8f5f5" stroke="#4aabab" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#0e3530" text-anchor="middle" x="175" y="1175">Juegos bipersonales</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#0e3530" text-anchor="middle" x="175" y="1189">de suma cero</text>
+
+<rect x="81"  y="1198" width="188" height="36" rx="9" fill="#d8f5f5" stroke="#4aabab" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#0e3530" text-anchor="middle" x="175" y="1213">Solución gráfica</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#0e3530" text-anchor="middle" x="175" y="1227">2×N y M×2</text>
+
+<!-- subs der U6 -->
+<rect x="791" y="1084" width="188" height="36" rx="9" fill="#d8f5f5" stroke="#4aabab" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#0e3530" text-anchor="middle" x="885" y="1099">Maximin: maximizar</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#0e3530" text-anchor="middle" x="885" y="1113">la mínima ganancia</text>
+
+<rect x="791" y="1122" width="188" height="36" rx="9" fill="#d8f5f5" stroke="#4aabab" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#0e3530" text-anchor="middle" x="885" y="1137">Minimax: minimizar</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#0e3530" text-anchor="middle" x="885" y="1151">la máxima pérdida</text>
+
+<rect x="791" y="1160" width="188" height="36" rx="9" fill="#d8f5f5" stroke="#4aabab" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#0e3530" text-anchor="middle" x="885" y="1175">Resolución por</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#0e3530" text-anchor="middle" x="885" y="1189">Programación Lineal</text>
+
+<rect x="791" y="1198" width="188" height="36" rx="9" fill="#d8f5f5" stroke="#4aabab" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#0e3530" text-anchor="middle" x="885" y="1213">Método gráfico</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#0e3530" text-anchor="middle" x="885" y="1227">2×M o N×2</text>
+
+
+<!-- ══════════════════════════════════════════
+     INTERCONEXIÓN EN LA ADMINISTRACIÓN
+══════════════════════════════════════════ -->
+<text font-family="Nunito,sans-serif" font-size="10" fill="#777" font-style="italic" text-anchor="middle" x="530" y="1280">ambas se conectan en</text>
+
+<rect x="290" y="1290" width="480" height="46" rx="22" fill="#5b6abf" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="13" font-weight="800" fill="#fff" text-anchor="middle" x="530" y="1310">Interconexión en la Administración</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="600" fill="#d0d8ff" text-anchor="middle" x="530" y="1328">Ambos modelos buscan minimizar el Costo Total</text>
+
+<!-- líneas a dos sub-nodos de interconexión -->
+<line stroke="#9090d0" stroke-width="1.8" fill="none" x1="420" y1="1336" x2="270" y2="1390"/>
+<line stroke="#9090d0" stroke-width="1.8" fill="none" x1="640" y1="1336" x2="790" y2="1390"/>
+
+<rect x="96" y="1390" width="348" height="46" rx="10" fill="#e8eaff" stroke="#7080cc" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#1a2070" text-anchor="middle" x="270" y="1408">En Colas: Costo de servicio</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#1a2070" text-anchor="middle" x="270" y="1424">+ Costo de espera</text>
+
+<rect x="616" y="1390" width="348" height="46" rx="10" fill="#e8eaff" stroke="#7080cc" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#1a2070" text-anchor="middle" x="790" y="1408">En Juegos: Pérdida máxima</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#1a2070" text-anchor="middle" x="790" y="1424">esperada frente a competencia</text>
+
+<!-- Aplicaciones reales -->
+<line stroke="#9090d0" stroke-width="1.5" fill="none" x1="530" y1="1436" x2="530" y2="1476"/>
+<text font-family="Nunito,sans-serif" font-size="10" fill="#777" font-style="italic" text-anchor="middle" x="530" y="1464">permite</text>
+
+<rect x="200" y="1476" width="660" height="46" rx="12" fill="#f0f0ff" stroke="#9090cc" stroke-width="1.2" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#1a2070" text-anchor="middle" x="530" y="1495">Aplicaciones: optimización de inventarios · centros de atención</text>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="700" fill="#1a2070" text-anchor="middle" x="530" y="1511">estrategias de marketing · licitaciones competitivas</text>
+
+
+<!-- ══════════════════════════════════════════
+     CONCEPTOS TRANSVERSALES
+══════════════════════════════════════════ -->
+<line stroke="#c4b8e8" stroke-width="2" fill="none" x1="530" y1="1522" x2="530" y2="1570"/>
+<text font-family="Nunito,sans-serif" font-size="10" fill="#777" font-style="italic" text-anchor="middle" x="530" y="1560">todos comparten</text>
+
+<rect x="80" y="1572" width="900" height="116" rx="16" fill="#fff" stroke="#b0adcc" stroke-width="1.5" filter="url(#sombra)"/>
+<text font-family="Nunito,sans-serif" font-size="11" font-weight="800" fill="#5264ae" text-anchor="middle" x="530" y="1594">CONCEPTOS TRANSVERSALES A TODAS LAS UNIDADES</text>
+
+<!-- fila 1 -->
+<rect x="100" y="1604" width="148" height="26" rx="13" fill="#5264ae"/>
+<text font-family="Nunito,sans-serif" font-size="10" font-weight="700" fill="#fff" text-anchor="middle" x="174" y="1621">Optimización</text>
+
+<rect x="260" y="1604" width="160" height="26" rx="13" fill="#5264ae"/>
+<text font-family="Nunito,sans-serif" font-size="10" font-weight="700" fill="#fff" text-anchor="middle" x="340" y="1621">Toma de decisiones</text>
+
+<rect x="432" y="1604" width="156" height="26" rx="13" fill="#5264ae"/>
+<text font-family="Nunito,sans-serif" font-size="10" font-weight="700" fill="#fff" text-anchor="middle" x="510" y="1621">Modelo matemático</text>
+
+<rect x="600" y="1604" width="160" height="26" rx="13" fill="#5264ae"/>
+<text font-family="Nunito,sans-serif" font-size="10" font-weight="700" fill="#fff" text-anchor="middle" x="680" y="1621">Recursos limitados</text>
+
+<rect x="772" y="1604" width="188" height="26" rx="13" fill="#5264ae"/>
+<text font-family="Nunito,sans-serif" font-size="10" font-weight="700" fill="#fff" text-anchor="middle" x="866" y="1621">Función objetivo</text>
+
+<!-- fila 2 -->
+<rect x="100" y="1640" width="186" height="26" rx="13" fill="#4a5aae"/>
+<text font-family="Nunito,sans-serif" font-size="10" font-weight="700" fill="#fff" text-anchor="middle" x="193" y="1657">Maximizar / Minimizar</text>
+
+<rect x="298" y="1640" width="180" height="26" rx="13" fill="#4a5aae"/>
+<text font-family="Nunito,sans-serif" font-size="10" font-weight="700" fill="#fff" text-anchor="middle" x="388" y="1657">Variables de decisión</text>
+
+<rect x="490" y="1640" width="186" height="26" rx="13" fill="#4a5aae"/>
+<text font-family="Nunito,sans-serif" font-size="10" font-weight="700" fill="#fff" text-anchor="middle" x="583" y="1657">Métodos cuantitativos</text>
+
+<rect x="688" y="1640" width="272" height="26" rx="13" fill="#4a5aae"/>
+<text font-family="Nunito,sans-serif" font-size="10" font-weight="700" fill="#fff" text-anchor="middle" x="824" y="1657">Minimizar el Costo Total</text>
+
+<!-- PIE -->
+<text font-family="Nunito,sans-serif" font-size="9.5" font-weight="400" fill="#aaa" font-style="italic" text-anchor="middle" x="530" y="1730">
+  Mapa conceptual elaborado con base en el apunte de Matemáticas VI: Investigación de Operaciones, FCA-UNAM, Plan 2016.
+</text>
+
+</svg>
+
+</body>
+</html>
